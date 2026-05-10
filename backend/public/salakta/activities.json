@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Plage de Salakta",
+    "type": "plage",
+    "description": "Plage de sable fin classée parmi les plus belles d'Afrique du Nord",
+    "prixMoyen": 0,
+    "dureeHeures": 4,
+    "recommandePour": "familles, couples, détente"
+  },
+  {
+    "name": "Port de pêche de Salakta",
+    "type": "visite",
+    "description": "Port historique avec bateaux traditionnels et vente de poisson frais chaque matin",
+    "prixMoyen": 0,
+    "dureeHeures": 2,
+    "recommandePour": "culture, photographie"
+  },
+  {
+    "name": "Médina de Mahdia",
+    "type": "excursion",
+    "description": "Ancienne médina fortifiée avec ses souks, la Skifa Kahla et vue panoramique",
+    "prixMoyen": 10,
+    "dureeHeures": 4,
+    "recommandePour": "histoire, shopping, couples"
+  },
+  {
+    "name": "Borj El Kebir",
+    "type": "monument",
+    "description": "Forteresse ottomane du XVIe siècle surplombant la mer",
+    "prixMoyen": 5,
+    "dureeHeures": 2,
+    "recommandePour": "histoire, photographie"
+  },
+  {
+    "name": "Marché central de Mahdia",
+    "type": "shopping",
+    "description": "Marché local avec fruits, légumes, épices et artisanat tunisien",
+    "prixMoyen": 20,
+    "dureeHeures": 2,
+    "recommandePour": "familles, cuisine locale"
+  },
+  {
+    "name": "Restaurant de fruits de mer El Moez",
+    "type": "restaurant",
+    "description": "Poisson grillé frais du jour, vue sur le port de Salakta",
+    "prixMoyen": 35,
+    "dureeHeures": 2,
+    "recommandePour": "couples, familles"
+  },
+  {
+    "name": "Café Sidi Salem",
+    "type": "restaurant",
+    "description": "Café traditionnel tunisien avec thé à la menthe et pâtisseries locales",
+    "prixMoyen": 10,
+    "dureeHeures": 1,
+    "recommandePour": "détente, ambiance locale"
+  },
+  {
+    "name": "Plongée sous-marine Cap Africa",
+    "type": "activite_sportive",
+    "description": "Découverte des fonds marins au large de Mahdia avec moniteur",
+    "prixMoyen": 80,
+    "dureeHeures": 3,
+    "recommandePour": "aventure, couples"
+  },
+  {
+    "name": "Promenade en bateau",
+    "type": "activite_sportive",
+    "description": "Tour en bateau le long de la côte avec arrêt baignade en pleine mer",
+    "prixMoyen": 40,
+    "dureeHeures": 3,
+    "recommandePour": "familles, groupes, aventure"
+  },
+  {
+    "name": "Musée de Mahdia",
+    "type": "musee",
+    "description": "Collection d'antiquités romaines et puniques trouvées dans la région",
+    "prixMoyen": 7,
+    "dureeHeures": 2,
+    "recommandePour": "histoire, culture"
+  },
+  {
+    "name": "Soirée couscous au poisson",
+    "type": "gastronomie",
+    "description": "Dîner traditionnel de couscous au poisson frais préparé à la maison",
+    "prixMoyen": 25,
+    "dureeHeures": 2,
+    "recommandePour": "familles, découverte culinaire"
+  },
+  {
+    "name": "Coucher de soleil à la Skifa Kahla",
+    "type": "visite",
+    "description": "Point de vue panoramique depuis la porte fortifiée de Mahdia au coucher de soleil",
+    "prixMoyen": 0,
+    "dureeHeures": 1,
+    "recommandePour": "couples, photographie, détente"
+  }
+]
